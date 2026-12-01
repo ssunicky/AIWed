@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>功能導覽選單</title>
+    <style>
+        /* 基礎全域樣式 */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* 選單容器 */
+        .menu-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 300px;
+        }
+
+        .menu-title {
+            margin-bottom: 25px;
+            color: #333333;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* 功能按鈕基礎樣式 */
+        .menu-item {
+            display: block;
+            text-decoration: none; /* 移除超連結底線 */
+            background-color: #007bff; /* 按鈕背景顏色 */
+            color: #ffffff; /* 文字顏色 */
+            padding: 12px 20px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: all 0.3s ease; /* 平滑過渡動畫 */
+        }
+
+        /* 最後一個按鈕不需要下邊距 */
+        .menu-item:last-child {
+            margin-bottom: 0;
+        }
+
+        /* 滑鼠懸停（Hover）效果 */
+        .menu-item:hover {
+            background-color: #0056b3; /* 懸停時變深色 */
+            transform: translateY(-2px); /* 微幅向上漂浮 */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        /* 第一個按鈕（選單首頁）的獨立樣式 */
+        .menu-item.main-menu {
+            background-color: #4a5568; /* 深灰色背景 */
+        }
+
+        /* 第一個按鈕的懸停效果 */
+        .menu-item.main-menu:hover {
+            background-color: #2d3748; /* 懸停時變更深色 */
+        }
+
+        /* 絲則翔選項（純文字標籤）的獨立樣式 */
+        .menu-label.szx-menu {
+            display: block;
+            background-color: #0d9488; /* 亮藍綠色背景 */
+            color: #ffffff; /* 文字顏色 */
+            padding: 12px 20px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: default; /* 滑鼠移上去顯示一般指標，表示不可點擊 */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <div class="menu-title">請選擇功能</div>
+        
+        
+        <!-- 絲則翔的選項（純文字標籤，不可點擊） -->
+        <div class="menu-label szx-menu">絲則翔的選項</div>
+        
+        <!-- 各功能選單按鈕（皆已設定對應的網址與目標右框架 target="rf"） -->
+        <a href="https://idol-orbit-profile-atlas.lovable.app" target="rf" class="menu-item">功能一：官方首頁</a>
+        <a href="https://idol-orbit-profile-atlas.lovable.app/auth" target="rf" class="menu-item">功能二：會員中心</a>
+        <a href="https://idol-orbit-profile-atlas.lovable.app/recommendations" target="rf" class="menu-item">功能三：推薦歌曲</a>
+        <a href="https://idol-orbit-profile-atlas.lovable.app/tickets" target="rf" class="menu-item">功能四：門票</a>
+        <a href="https://www.instagram.com/i_dle_official/" target="_blank" class="menu-item">功能五：官方IG</a>
+	     <a href="https://reurl.cc/GgWkZ3" target="_blank" class="menu-item">功能六：我的AI</a>
+
+    </div>
+
+</body>
+</html>
